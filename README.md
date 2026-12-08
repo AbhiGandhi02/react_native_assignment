@@ -24,7 +24,6 @@ Scan the QR code with Expo Go (Android/iOS), or press `a` to open the Android em
 src/app/_layout.tsx   Root Stack layout (header hidden)
 src/app/index.tsx     CampusStore Home screen
 docs/screenshots/     Milestone screenshots
-docs/a1-demo.mp4      Assignment 1 demo video
 ```
 
 ## Milestones
@@ -48,4 +47,3 @@ Changes:
 | --- | --- |
 | ![Home](docs/screenshots/a1-home.png) | ![Small phone](docs/screenshots/a1-small-phone.png) |
 
-Demo: [`docs/a1-demo.mp4`](docs/a1-demo.mp4)
